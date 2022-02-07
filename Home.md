@@ -8,6 +8,10 @@
 * Licencia
 
 ### CV
+- akfjvaiva vajfnvav afjnvav
+fvafv
+afbafgb
+agfb
 
 ### Descripción equipo
 
