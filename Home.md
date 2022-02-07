@@ -2,8 +2,8 @@
 
 ### ÍNDICE 
 * [CV](https://github.com/jabejarano/LTAW-Practicas/wiki#cv)
-* [Descripción equipo](https://github.com/jabejarano/LTAW-Practicas/wiki#Descripciónequipo)
-* [Enlaces de interés](https://github.com/jabejarano/LTAW-Practicas/wiki#Enlacesdeinterés)
+* [Descripción equipo](https://github.com/jabejarano/LTAW-Practicas/wiki#Descripción-equipo)
+* [Enlaces de interés](https://github.com/jabejarano/LTAW-Practicas/wiki#Enlaces-de-interés)
 * Autor
 * Licencia
 
