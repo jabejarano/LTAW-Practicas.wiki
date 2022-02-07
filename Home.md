@@ -1,3 +1,13 @@
+### ÍNDICE
+* CV
+* Descripción equipo
+* Enlaces de interés 
+* Autor
+* Licencia
+
+
+
+
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
