@@ -1,12 +1,21 @@
 ![](https://github.com/jabejarano/LTAW-Practicas/blob/main/P0/wiki/Presentación%20de%20Finanzas%20Informe%20Finanzas%20Patrones%20Abstractos%20Minimalista%20Negro%20Blanco%20y%20Verde%20Azulado.png)
 
 ### ÍNDICE
-* CV
-* Descripción equipo
+* [CV](https://github.com/jabejarano/LTAW-Practicas/wiki/Home/_edit#CV)
+* [Descripción equipo](https://github.com/jabejarano/LTAW-Practicas/wiki/Home/_edit#Descripción equipo)
 * Enlaces de interés 
 * Autor
 * Licencia
 
+### CV
+
+### Descripción equipo
+
+### Enlaces de interés 
+
+### Autor
+
+### Licencia
 
 
 
