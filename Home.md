@@ -4,8 +4,8 @@
 * [CV](https://github.com/jabejarano/LTAW-Practicas/wiki#cv)
 * [Descripción equipo](https://github.com/jabejarano/LTAW-Practicas/wiki#Descripción-equipo)
 * [Enlaces de interés](https://github.com/jabejarano/LTAW-Practicas/wiki#Enlaces-de-interés)
-* Autor
-* Licencia
+* [Autor](https://github.com/jabejarano/LTAW-Practicas/wiki#autor)
+* Licencia 
 
 ### CV
 - akfjvaiva vajfnvav afjnvav
