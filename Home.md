@@ -32,7 +32,7 @@ universidad Rey Juan Carlos, Madrid.
 ### Enlaces de interés 
 * Redes sociales
   * [Instagram](https://www.instagram.com/jbsiguenza_/)
-  * [Twitter](https://twitter.com/Ibeja_)
+  * [Twitter](https://twitter.com/Ibeja_) 
   * [Twitch](https://www.twitch.tv/ib3ja)
 * Mi perfil de Github
        * [Github](https://github.com/jabejarano/LTAW-Practicas)
