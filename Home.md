@@ -29,6 +29,9 @@ universidad Rey Juan Carlos, Madrid.
 | Fabricante | Pantalla | Procesador| Memoria | Almacenamiento |
 |---------   |----------|-----------|---------|----------------|
 | Apple Inc  |    pantalla widescreen brillante retroiluminada por LED de 13.3 pulgadas (diagonal) con soporte para millones de colores    |   Procesador Intel Core i5 dual core de 2.5 GHz (Turbo Boost de hasta 3.1 GHz) con 3 MB de caché L3  |   2.9 GHz 8 GB de memoria DDR3 de 1600 MHz    |  2.5 GHz Disco duro de 500 GB (5400 rpm)   |  
+
+![](https://github.com/jabejarano/LTAW-Practicas/blob/main/P0/wiki/macbook-pro-2012.jpeg)
+
 ### Enlaces de interés 
 * Redes sociales
   * [Instagram](https://www.instagram.com/jbsiguenza_/)
