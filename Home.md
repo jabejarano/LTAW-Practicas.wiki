@@ -23,6 +23,7 @@ agfb
   * [Instagram](https://www.instagram.com/jbsiguenza_/)
   * [Twitter](https://twitter.com/Ibeja_)
   * [Twitch](https://www.twitch.tv/ib3ja)
+Aquí hay información sobre [los enlaces](#Enlaces) en markdwon
 ### Autor
 
 ### Licencia
