@@ -23,8 +23,6 @@ agfb
   * [Instagram](https://www.instagram.com/jbsiguenza_/)
   * [Twitter](https://twitter.com/Ibeja_)
   * [Twitch](https://www.twitch.tv/ib3ja)
-Aquí hay información sobre [los enlaces](#Enlaces) en markdwon
-### Autor
 
 ### Licencia
 ![](https://github.com/jabejarano/LTAW-Practicas/raw/main/P0/wiki/Captura%20de%20pantalla%202022-02-07%20a%20las%2013.19.26.png)
