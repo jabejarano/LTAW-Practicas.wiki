@@ -8,10 +8,21 @@
 * [Licencia](https://github.com/jabejarano/LTAW-Practicas/wiki#licencia)
 
 ### CV
-- akfjvaiva vajfnvav afjnvav
-fvafv
-afbafgb
-agfb
+#### *José Antonio Bejarano*
+* **DNI**: 87654321C
+* **Fecha de nacimiento**: 18/09/1996
+* **E-mail**: ja.bejarano.2016@alumnos.urjc.es
+
+#### *Experiencia profesional*
+* Socorrista (agosto 2017 – septiembre 2018)
+* Montaje de eventos (abril 2018)
+* Reparto de dorsales (Abril 2019)
+
+#### *Formación académica*
+* Bachillerato científico tecnológico
+* Actualmente cursando un Grado en Sistemas Audiovisuales y Multimedia en la
+universidad Rey Juan Carlos, Madrid.
+
 
 ### Descripción equipo
 #### El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
