@@ -3,7 +3,8 @@
 * [Documentación Ténica](https://github.com/jabejarano/LTAW-Practicas/wiki#cv)
   * [Servidor Web](https://github.com/jabejarano/LTAW-Practicas/wiki#Descripción-equipo)
   * [Front End](https://github.com/jabejarano/LTAW-Practicas/wiki#Enlaces-de-interés)
-* [Autor](https://github.com/jabejarano/LTAW-Practicas/wiki#autor)
+* [Mejoras](https://github.com/jabejarano/LTAW-Practicas/wiki#autor)
+* [Manual de Usuario](https://github.com/jabejarano/LTAW-Practicas/wiki#autor)
 * [Licencia](https://github.com/jabejarano/LTAW-Practicas/wiki#licencia)
 
 ### CV
