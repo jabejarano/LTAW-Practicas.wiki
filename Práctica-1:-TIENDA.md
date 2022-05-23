@@ -2,7 +2,7 @@
 
 ### ÍNDICE 
 * [Documentación Ténica](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-1:-TIENDA#Documentación-Técnica)
-  * [Servidor Web (back end)](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-1:-TIENDA#Servidor-web-(back-end))
+  * [Servidor Web (back end)](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-1:-TIENDA#servidor-web-back-end)
   * [Front End](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-1:-TIENDA#Front-End)
 * [Mejoras](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-1:-TIENDA#Mejoras)
 * [Manual de Usuario](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-1:-TIENDA#Manual-de-Usuario)
