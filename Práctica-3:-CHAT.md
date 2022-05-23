@@ -2,7 +2,7 @@
 
 
 ### ÍNDICE 
-* [Documentación Ténica](https://github.com/jabejarano/LTAW-Practicas/wiki#Documentación-Técnica)
+* [Documentación Ténica](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-3:-CHAT#Documentación-Técnica)
   * [Servidor Web (back end)](https://github.com/jabejarano/LTAW-Practicas/wiki#Servidor-Web)
   * [Front End](https://github.com/jabejarano/LTAW-Practicas/wiki#Front-End)
 * [Mejoras](https://github.com/jabejarano/LTAW-Practicas/wiki#mejoras)
