@@ -13,9 +13,14 @@
 
 ## Documentación Técnica
 ### Servidor web (back end)
+Para programar el servidor web he utilizado node.js, lo primero que hace el servidor es requerir los módulos que vamos a utilizar:
+* http
+* express
+* colors
+* socket.io
 
 ### Front End
-
+Está formado por los archivos chat.html y diseño-chat.css, los dos archivos son bastantes básicos ambos están en la carpeta public junto con las fuentes de letra y chat-cliente.js.
 ## Mejoras
 No he implementado mejoras
 ## Manual de usuario. 
