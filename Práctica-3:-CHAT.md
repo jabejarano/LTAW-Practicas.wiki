@@ -2,7 +2,7 @@
 
 
 ### ÍNDICE 
-* [Documentación Ténica](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-3:-CHAT#Documentación-Técnica)
+* [Documentación Técnica](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-3:-CHAT#Documentación-Técnica)
   * [Servidor Web (back end)](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-3:-CHAT#Servidor-Web)
   * [Front End](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-3:-CHAT#Front-End)
 * [Mejoras](https://github.com/jabejarano/LTAW-Practicas/wiki/Práctica-3:-CHAT#mejoras)
@@ -19,11 +19,16 @@ Para programar el servidor web he utilizado node.js, lo primero que hace el serv
 * colors
 * socket.io
 
+Después declaramos el puerto donde va a escuchar el servidor, en este caso el puerto 8090. También on express creamos una aplicación web "const app = express();", Crea el servidor de websockets, asociado al servidor http.
+
+
+
 ### Front End
 Está formado por los archivos chat.html y diseño-chat.css, los dos archivos son bastantes básicos ambos están en la carpeta public junto con las fuentes de letra y chat-cliente.js.
 ## Mejoras
 No he implementado mejoras
 ## Manual de usuario. 
 ## Autor
+[José Antonio Bejarano](https://github.com/jabejarano)
 ## Licencia
 ![](https://github.com/jabejarano/LTAW-Practicas/raw/main/P0/wiki/Captura%20de%20pantalla%202022-02-07%20a%20las%2013.19.26.png)
