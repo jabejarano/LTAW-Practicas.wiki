@@ -25,7 +25,7 @@
 *universidad Rey Juan Carlos*, Madrid.
 
 
-### Descripción equipo
+### Descripción técnica del equipo
 #### El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
 | Fabricante | Pantalla | Procesador| Memoria | Almacenamiento |
 |---------   |----------|-----------|---------|----------------|
