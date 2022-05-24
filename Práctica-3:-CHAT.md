@@ -37,16 +37,20 @@ El resto de mensjaes que no sean comandos sí los re-enviará a los participante
 
 ### Front End
 Está formado por los archivos *chat.html* y *diseño-chat.css*, los dos archivos son bastantes básicos ambos están en la carpeta public junto con las fuentes de letra y *chat-cliente.js*.
+
 ## Mejoras
 No he implementado mejoras
+
 ## Manual de usuario. 
 Para ejecutar el chat en local debemos seguir los siguientes pasos:
 1. Descargar Node.js
 2. Descargar los archivos usados en este práctica
+   * Descargar los archivos usados para el chat que se encuentran en la siguiente carpeta [Carpeta chat](https://github.com/jabejarano/LTAW-Practicas/tree/main/P3)
 3. Descargar los módulos necesarios para crear el chat
 4. Lanzamos el servidor web con node
 5. Abrimos un navegador
 
+## Autor
 [José Antonio Bejarano](https://github.com/jabejarano)
 ## Licencia
 ![](https://github.com/jabejarano/LTAW-Practicas/raw/main/P0/wiki/Captura%20de%20pantalla%202022-02-07%20a%20las%2013.19.26.png)
