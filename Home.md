@@ -15,9 +15,9 @@
 * **E-mail**: ja.bejarano.2016@alumnos.urjc.es
 
 #### *Experiencia profesional*
-* Socorrista (agosto 2017 – septiembre 2018)
-* Montaje de eventos (abril 2018)
-* Reparto de dorsales (Abril 2019)
+* *Socorrista* (agosto 2017 – septiembre 2018)
+* *Montaje de eventos* (abril 2018)
+* *Reparto de dorsales* (Abril 2019)
 
 #### *Formación académica*
 * Bachillerato científico tecnológico
