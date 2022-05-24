@@ -22,7 +22,7 @@
 #### *Formación académica*
 * Bachillerato científico tecnológico
 * Actualmente cursando un Grado en Sistemas Audiovisuales y Multimedia en la
-universidad Rey Juan Carlos, Madrid.
+*universidad Rey Juan Carlos*, Madrid.
 
 
 ### Descripción equipo
