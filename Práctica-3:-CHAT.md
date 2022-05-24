@@ -46,9 +46,18 @@ Para ejecutar el chat en local debemos seguir los siguientes pasos:
 1. Descargar Node.js
 2. Descargar los archivos usados en este práctica
    * Descargar los archivos usados para el chat que se encuentran en la siguiente carpeta --> [Carpeta chat](https://github.com/jabejarano/LTAW-Practicas/tree/main/P3)
-3. Descargar los módulos necesarios para crear el chat
+3. Descargar los módulos necesarios para crear el chat, mediante los siguientes comandos
+   * npm i websocket
+   * npm i colors
+   * npm i express
+   * npm i socket.io
+Estos comandos tenemos que implementarlos en la terminal integrada en la carpeta descargada anteriormente
 4. Lanzamos el servidor web con node
+   * En la misma terminal ejecutamos el siguiente comando: *node chat-server.js*
 5. Abrimos un navegador
+   * Abrimos un navegador e introducimos la url del localhost en el puerto 8090, ya que es el puerto donde está escuchando el servidor:localhost:8090]
+
+**CHAT CARGADO**
 
 ## Autor
 [José Antonio Bejarano](https://github.com/jabejarano)
