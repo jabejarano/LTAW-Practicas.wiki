@@ -40,7 +40,13 @@ Está formado por los archivos *chat.html* y *diseño-chat.css*, los dos archivo
 ## Mejoras
 No he implementado mejoras
 ## Manual de usuario. 
-## Autor
+Para ejecutar el chat en local debemos seguir los siguientes pasos:
+1. Descargar Node.js
+2. Descargar los archivos usados en este práctica
+3. Descargar los módulos necesarios para crear el chat
+4. Lanzamos el servidor web con node
+5. Abrimos un navegador
+
 [José Antonio Bejarano](https://github.com/jabejarano)
 ## Licencia
 ![](https://github.com/jabejarano/LTAW-Practicas/raw/main/P0/wiki/Captura%20de%20pantalla%202022-02-07%20a%20las%2013.19.26.png)
