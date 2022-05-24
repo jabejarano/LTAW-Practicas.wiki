@@ -57,7 +57,7 @@ Estos comandos tenemos que implementarlos en la terminal integrada en la carpeta
 5. Abrimos un navegador
    * Abrimos un navegador e introducimos la url del localhost en el puerto 8090, ya que es el puerto donde está escuchando el servidor:localhost:8090]
 
-**CHAT CARGADO**
+   **¡¡CHAT CARGADO!!**
 
 ## Autor
 [José Antonio Bejarano](https://github.com/jabejarano)
