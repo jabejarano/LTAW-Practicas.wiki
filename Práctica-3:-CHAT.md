@@ -45,7 +45,7 @@ No he implementado mejoras
 Para ejecutar el chat en local debemos seguir los siguientes pasos:
 1. Descargar Node.js
 2. Descargar los archivos usados en este práctica
-   * Descargar los archivos usados para el chat que se encuentran en la siguiente carpeta [Carpeta chat](https://github.com/jabejarano/LTAW-Practicas/tree/main/P3)
+   * Descargar los archivos usados para el chat que se encuentran en la siguiente carpeta --> [Carpeta chat](https://github.com/jabejarano/LTAW-Practicas/tree/main/P3)
 3. Descargar los módulos necesarios para crear el chat
 4. Lanzamos el servidor web con node
 5. Abrimos un navegador
