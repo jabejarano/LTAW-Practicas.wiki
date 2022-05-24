@@ -23,9 +23,9 @@ Después declaramos el puerto donde va a escuchar el servidor, en este caso el p
 
 A continuación, está definido el punto de entrada de la aplicación web, el archivo "chat.html" dentro de la carpeta "public". Esta carpeta contiene ficheros estáticos. Después con "io.on('connect', (socket)" creamos en Evento "Nueva conexión", se imprimirá por la terminal en amarillo "Nueva conexión"  y cada vez que se realice este evento se sumará 1 a la variables "user" para llevar la cuenta de cuántos usuarios están conectados.
 
-También hay 2 mensajes que van a recibir todos los usuarios, "BIENVENIDO AL CHAT" lo recibirá todo usuario nada más conectarse al chat junto con "NUEVO USUARIO CONECTADO", si ya había usuarios conectados en el chat recibirán "NUEVO USUARIO CONECTADO" cada vez que se conecte un usuario nuevo (este mensaje lo recibirán todos los usuarios siempre).
+También hay 2 mensajes que van a recibir todos los usuarios, *"Bienvenido al chat"* lo recibirá todo usuario nada más conectarse al chat junto con *"Nuevo usuario conectado"*, si ya había usuarios conectados en el chat recibirán *"Nuevo usuario conectado"* cada vez que se conecte un usuario nuevo (este mensaje lo recibirán todos los usuarios siempre).
 
-Por último, el programa diferencia cuando un usuario escribe un mensaje que se reenviará al resto de usuario y cuando y cuando un usuario escribe un comando solicitando información. Se analiza el mensaje recibido y si empieza por "/" el programa entenderá que es un comando y el mensaje de respuesta solo irá dirigido al usuario que ha escrito el comando, los diferentes comandos son:
+Por último, el programa diferencia cuando un usuario escribe un mensaje que se reenviará al resto de usuario y cuando y cuando un usuario escribe un comando solicitando información. Se analiza el mensaje recibido y si empieza por **"/"** el programa entenderá que es un comando y el mensaje de respuesta solo irá dirigido al usuario que ha escrito el comando, los diferentes comandos son:
 
 * **/help**: Mostrará una lista con todos los comandos soportados
 * **/list**: Devolverá el número de usuarios conectados
