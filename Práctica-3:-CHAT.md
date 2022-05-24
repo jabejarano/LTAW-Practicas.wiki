@@ -28,15 +28,15 @@ También hay 2 mensajes que van a recibir todos los usuarios, "BIENVENIDO AL CHA
 Por último, el programa diferencia cuando un usuario escribe un mensaje que se reenviará al resto de usuario y cuando y cuando un usuario escribe un comando solicitando información. Se analiza el mensaje recibido y si empieza por "/" el programa entenderá que es un comando y el mensaje de respuesta solo irá dirigido al usuario que ha escrito el comando, los diferentes comandos son:
 
 * **/help**: Mostrará una lista con todos los comandos soportados
-* /list: Devolverá el número de usuarios conectados
-* /hello: El servidor nos devolverá el saludo
-* /date: Nos devolverá la fecha
+* **/list**: Devolverá el número de usuarios conectados
+* **/hello**: El servidor nos devolverá el saludo
+* **/date**: Nos devolverá la fecha
 
 El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat.
 
 
 ### Front End
-Está formado por los archivos chat.html y diseño-chat.css, los dos archivos son bastantes básicos ambos están en la carpeta public junto con las fuentes de letra y chat-cliente.js.
+Está formado por los archivos *chat.html* y *diseño-chat.css*, los dos archivos son bastantes básicos ambos están en la carpeta public junto con las fuentes de letra y *chat-cliente.js*.
 ## Mejoras
 No he implementado mejoras
 ## Manual de usuario. 
