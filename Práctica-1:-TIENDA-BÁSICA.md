@@ -27,6 +27,6 @@ El funcionamiento de esta página es muy simple:
 En primer lugar nada más entrar nos encontraremos con el nombre de la tienda **"BLOCKBUSTERS"** y más abajo 3 géneros de cine, si haces click en cualquiera de los 3 entraras en la página de la película de ese género (corre!! cada mes cambian las películas que hay en oferta). En cada página de cada película encontrarás el nombre de la Peli junto con su portada, una ficha técnica y una breve sinopsis de la misma. Dentro de cada página podrás volver a la página principal pulsando sobre el botón "Página principal". 
 
 ## Autor
-
+[José Antonio Bejarano Sigüenza](https://github.com/jabejarano)
 ## Licencia
 ![](https://github.com/jabejarano/LTAW-Practicas/raw/main/P0/wiki/Captura%20de%20pantalla%202022-02-07%20a%20las%2013.19.26.png)
