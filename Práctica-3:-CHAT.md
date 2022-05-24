@@ -60,6 +60,6 @@ Estos comandos tenemos que implementarlos en la terminal integrada en la carpeta
    **¡¡CHAT CARGADO!!**
 
 ## Autor
-[José Antonio Bejarano](https://github.com/jabejarano)
+[José Antonio Bejarano Sigüenza(https://github.com/jabejarano)
 ## Licencia
 ![](https://github.com/jabejarano/LTAW-Practicas/raw/main/P0/wiki/Captura%20de%20pantalla%202022-02-07%20a%20las%2013.19.26.png)
